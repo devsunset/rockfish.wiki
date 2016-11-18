@@ -5,13 +5,11 @@
 -------------------------------------------------------------------------------	
 
 ``` 
-   Easy Simple Mobile Server Middleware
+   Easy Simple Mobile Middleware Server 
    
-   Full Stack Mobile Develop Process
+   Full Stack Mobile Server Develop Process
 
-   Non-Bolcking Process
-
-   Easy Simple Scale Out Support
+   Server Programming Study Project
 ``` 
 
 -------------------------------------------------------------------------------	
@@ -25,10 +23,16 @@
  ![ScreenShot](https://github.com/devsunset/rockfish/blob/master/rockfish_system.png)
  
 
-#  [readme - rockfish_introduce.pdf] - 소개 
+#  [introduce - rockfish_introduce.pdf]
 <https://github.com/devsunset/rockfish/blob/master/rockfish_introduce.pdf>
 
-#  [readme - rockfish_function.txt] - 기능 테스트
+#  [presentation - rockfish_pt.zip]
+<https://github.com/devsunset/rockfish/blob/master/rockfish_pt.zip>
+
+rockfish_pt.zip 압축 해제 /rockfish_pt/rockfish/pt/rockfish.html
+브라우져에서 실행 PgDn 버튼 클릭 하면서 보기 (reveal.js로 작성)
+
+#  [function - rockfish_function.txt]
 <https://github.com/devsunset/rockfish/blob/master/rockfish_function.txt>
 
 
@@ -38,16 +42,30 @@
 
 -------------------------------------------------------------------------------  
 
-■ ROCKFISH 4 MINUTE 30 SECONDS DEMO ■
+■ ROCKFISH MINI DEMO ■
 
-* Demo 설명
+* Demo 시나리오
 
    IDX,TEMP1,TEMP2,TEMP3 4개의 컬럼을 가진 TB_ROCKFISH 테이블에 
    CRUD 처리 및 로그인 , 로그아웃 , 파일 업로드, 다운로드를 제공 하는 
    스프링 기반 웹 프로젝트 서비스를 Tomcat 서버 2대에서 구동 하고 
    단말 (Rockfish Android , Web version Sample Test 프로그램)에서 
    Https,Http 통신을 사용하여 Rockfish Middleware 서버를 통해 서비스 
-   호출 테스트 및 관리 콘솔 에서 해당 서비스 모니터링 하는 시나리오 
+   호출 테스트 및 관리 콘솔 에서 해당 서비스 모니터링
+
+   <https://youtu.be/a1-woEXZ6Wg>
+   
+   [![ScreenShot](https://github.com/devsunset/rockfish/blob/master/screenshot.png)](https://youtu.be/a1-woEXZ6Wg)
+
+
+■ ROCKFISH FULL DEMO ■
+
+   <https://youtu.be/fYVJlEjYmZ8>
+
+   [![ScreenShot](https://github.com/devsunset/rockfish/blob/master/screenshot.png)](https://youtu.be/fYVJlEjYmZ8)   
+
+
+■ ROCKFISH DEMO LINK ■
 
    Server IP : 175.126.112.125
 
@@ -57,20 +75,6 @@
    Web Client : <http://175.126.112.125:7777/rockfish_client_web/rockfish_client_web.html>   
 
    Console     : <http://175.126.112.125:3000>  rockfish/rockfish
-   
-
-   <https://youtu.be/a1-woEXZ6Wg>
-   
-   [![ScreenShot](https://github.com/devsunset/rockfish/blob/master/screenshot.png)](https://youtu.be/a1-woEXZ6Wg)
-
-
-
-■ ROCKFISH 14 MINUTE DEMO ■
-
-   <https://youtu.be/fYVJlEjYmZ8>
-
-   [![ScreenShot](https://github.com/devsunset/rockfish/blob/master/screenshot.png)](https://youtu.be/fYVJlEjYmZ8)
-   
 
  -------------------------------------------------------------------------------  
 
@@ -78,38 +82,38 @@
 
 -------------------------------------------------------------------------------  
 
-   - Rockfish 소개 
+   - Rockfish 
    
       <https://www.youtube.com/watch?v=sDxu_vjbvdU>
       
        [![ScreenShot](https://ci5.googleusercontent.com/proxy/nCEMvckyQHrwHEdbLfoR_h_Ctw5TtWIgmx6KlTV4m19JFc-yY0KWfflV-GPWzJ5cSDEYd2Fw_pLmRCPWWqE7GDBAWCqM_6rveJnFB-RBn5fZZZac4a8x7WpQ_gfatfO_NBx7bb2zgUtzfpXgL8T-LDOuEZa1yV91TwTw0v1jCy4IWonEdV-pgbT5=s0-d-e1-ft#http://i.ytimg.com/vi/sDxu_vjbvdU/hqdefault.jpg?w=480&h=270&feature=em-upload_owner&sigh=Vqr0W9Ojxzg-uC-oTmOwVwHtZIo)](https://www.youtube.com/watch?v=sDxu_vjbvdU)
 
-   - Rockfish Service 소개
+   - Rockfish Service
    
       <https://www.youtube.com/watch?v=FwCHpq80U4M>
       
       [![ScreenShot](https://ci6.googleusercontent.com/proxy/MbT4-Neal6P_l9Mcdk7ufs8fir9yi_CECfYunWhSjszZVg0oKn9SMGXrwusOl7miKOyieBaWGnUpNUvMAiKjRXBloj5dpgWkN1z_pmoXuBByb_d37kp0v-tWmv_fBl7P2rSAx8cdZHbNAy_PanpDm7rVoRlHVBGMYbPeN9I26siWK4JLxCTbTS7z=s0-d-e1-ft#http://i.ytimg.com/vi/pFN1qQOXLOw/hqdefault.jpg?w=480&h=270&feature=em-upload_owner&sigh=9oWf_eKb8A7u3V9S7yoyWiO45f4)](https://www.youtube.com/watch?v=FwCHpq80U4M)
 
-   - Rockfish Server 소개 
+   - Rockfish Server 
    
       <https://www.youtube.com/watch?v=yiL-zqZGXVA>
       
       [![ScreenShot](https://ci3.googleusercontent.com/proxy/RfY0vPxfMmvfW02Btys7pIbAhGi8K5xzBFQa9O_WAYYba9gfQ5ri9W6HwfArKYKn3pd45qJOn2FG6XxfmNu-tNGl7FPCqJf9ARtYSUwIM6eaGUpmnaNNROwFbMf1PDd8sPfXjaOEGn1uts5KJFHGoWLeSqcwXz5RiJv-ths3jIxf6tEkvPHbr0-l=s0-d-e1-ft#http://i.ytimg.com/vi/yiL-zqZGXVA/hqdefault.jpg?w=480&h=270&feature=em-upload_owner&sigh=IM-TsnOwYABd__LmgxtvftK0Ecc)](https://www.youtube.com/watch?v=yiL-zqZGXVA)
 
-   - Rockfish Console 소개
+   - Rockfish Console
    
       <https://www.youtube.com/watch?v=iTIZIwQoeDU>
       
       [![ScreenShot](https://ci6.googleusercontent.com/proxy/AU-TERy4XfSMcjpaj--90TTuTWFJ98fPtCGzXaUX4mWxr0dtBcqvonXTP8SoWTo_XYsoLDCc_lE5R1miBMabjRjB7_fqqZT93G9JBk9bzYitL0-GrE5SX_7XO7QK--CguQD4jblfc4ZdcXa-_oK8DNuFCnLmIrvsw2ySPCybac7mOZFTKv5AyJ5m=s0-d-e1-ft#http://i.ytimg.com/vi/iTIZIwQoeDU/hqdefault.jpg?w=480&h=270&feature=em-upload_owner&sigh=z67EvLMl-Sogfg7owqWiQRB7B44
 )](https://www.youtube.com/watch?v=iTIZIwQoeDU)
 
-   - Rockfish Client 소개 
+   - Rockfish Client 
    
       <https://www.youtube.com/watch?v=6EYsBjVaTXY>
       
       [![ScreenShot](https://ci6.googleusercontent.com/proxy/MbT4-Neal6P_l9Mcdk7ufs8fir9yi_CECfYunWhSjszZVg0oKn9SMGXrwusOl7miKOyieBaWGnUpNUvMAiKjRXBloj5dpgWkN1z_pmoXuBByb_d37kp0v-tWmv_fBl7P2rSAx8cdZHbNAy_PanpDm7rVoRlHVBGMYbPeN9I26siWK4JLxCTbTS7z=s0-d-e1-ft#http://i.ytimg.com/vi/pFN1qQOXLOw/hqdefault.jpg?w=480&h=270&feature=em-upload_owner&sigh=9oWf_eKb8A7u3V9S7yoyWiO45f4)](https://www.youtube.com/watch?v=6EYsBjVaTXY)
 
-   - Rockfish 맺음
+   - Rockfish
    
       <https://www.youtube.com/watch?v=pFN1qQOXLOw>
       
@@ -122,7 +126,7 @@
 
 -------------------------------------------------------------------------------       
 
-#  [readme - rockfish_install.txt] - 설치
+#  [install - rockfish_install.txt]S
 <https://github.com/devsunset/rockfish/blob/master/rockfish_install.txt>
 
 
@@ -136,9 +140,7 @@
 
  Windows7 64bit 환경 에서 테스트 하였으며 32bit에서는 동작 안합니다.
 
- Windows8,Windows10은 테스트 못해 보았는데 설치 하시는 분 계시면 설치 결과 feedback 주시면 
-
- 감사 하겠습니다. ^^
+ Windows8,Windows10은 테스트 못해 보았는데 설치 하시는 분 계시면 설치 결과 feedback 주시면  감사 하겠습니다. ^^
 
  통합 모듈 설치 방법은 아래와 같습니다. 
 
@@ -148,7 +150,7 @@ Google Drive에 임시 공유
 https://drive.google.com/file/d/0B-RetjmV0gmVVFVWbWhEU21TYlU/view?usp=sharing - rockfish.zip
 
 
-https://drive.google.com/file/d/0B-RetjmV0gmVRk9JbGJ3UUR3UXc/view - cirepo.zip
+https://drive.google.com/file/d/0B-RetjmV0gmVRk9JbGJ3UUR3UXc/view?usp=sharing- cirepo.zip
 
 
 https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - dev.zip
@@ -158,8 +160,7 @@ https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - 
 
  (참고 - zip파일로 다운로드 시 모듈 파일 경로가 길어 압축 해제 시 오류 발생)
 
-  Windows 에서는 반디집 (무료 압축 파일 - 개인/기업 모두 사용 가능) 사용 하여
-  압축 해제 하시기 바랍니다.   
+  Windows 에서는 반디집 (무료 압축 파일 - 개인/기업 모두 사용 가능) 사용 하여 압축 해제 하시기 바랍니다.   
 
   https://www.bandisoft.co.kr/bandizip/help/longpath/
     
@@ -176,6 +177,7 @@ https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - 
   C:\rockfish\runWindows\rockfish.bat  
   
   (기존 설치 프로그램이 존재한다면 시작 시 포트 충돌 발생할 경우 있음)
+  
   (기존 서비스 종료 후 테스트 하거나 설치 프로그램 포트 변경 후 실행)
 
   ### port 사용 현황 ###
@@ -195,6 +197,8 @@ https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - 
   tomcat1 8080
   
   tomcat2 8081
+
+  scouter (APM) 6100
 
   실행 후 
 
@@ -235,10 +239,11 @@ https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - 
 
 # ■ Rockfish setting
 ```java
-   (Authentication), (Authorization), (Access Control), (Load balancing), (CI), (Stress Test) 
-   * rockfish_control_redis - Completed 
-   * rockfish_loadbalancing_nginx - Completed 
+   (Authentication), (Authorization), (Access Control), (Load balancing), (CI), (Stress Test) (APM)
+   * rockfish_apm - Completed   
    * rockfish_ci - Completed   
+   * rockfish_control_redis - Completed 
+   * rockfish_loadbalancing_nginx - Completed   
    * rockfish_stress_test_jmeter - Completed
 ``` 
 
@@ -246,22 +251,13 @@ https://drive.google.com/file/d/0B-RetjmV0gmVaFJSai0zS1F0S2s/view?usp=sharing - 
 
 #		■■ Next To-Do Module
 
-I WANT YOU ^^
+I WANT YOU ^^ 함께 rockfish 오픈 소스 프로젝트 진행 하실 분 환영합니다.
 
+아래 Next To-Do 모듈에 대해 같이 공부하며 진행 하실 분 계시면  부담 갖지 마시고  devsunset@gmail.com 으로 연락 주세요 ^^
 
-함께 rockfish 오픈 소스 프로젝트 진행 하실 분 계실까요 ...
+서로 아는건 공유하고 모르는건 같이 배워 가며 즐겁게 코딩하실 마음만  있으시면 언제든지 환영 합니다. 
 
-아래 Next To-Do 모듈에 대해 같이 공부하며 진행 하실 분 계시면 
-
-부담 갖지 마시고  devsunset@gmail.com 으로 연락 주세요 ^^
-
-서로 아는건 공유하고 모르는건 같이 배워 가며 즐겁게 코딩하실 마음만 
-
-있으시면 언제든지 환영 합니다. 
-
-아래 모듈 말고 다른 언어나 기술로 추가 하시고 싶은 내용이 있으시다면 
-
-의견 주시면 감사하겠습니다.
+아래 모듈 말고 다른 언어나 기술로 추가 하시고 싶은 내용이 있으시다면 의견 주시면 감사하겠습니다.
 
 -------------------------------------------------------------------------------	
 
